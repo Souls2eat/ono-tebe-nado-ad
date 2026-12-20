@@ -9,9 +9,8 @@ html {
 }
 
 body {
+  width: 1100px;
   margin: 0 auto;
-  min-width: 1100px;
-  max-width: 1440px;
   min-height: 100vh;
   font-family: 'Raleway', 'Helvetica Neue', Arial, sans-serif;
   font-weight: 400;
