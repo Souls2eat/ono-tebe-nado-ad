@@ -3,6 +3,7 @@
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
   padding: 70px 50px;
+  margin: 19px 0;
 }
 
 .header__links-list {
