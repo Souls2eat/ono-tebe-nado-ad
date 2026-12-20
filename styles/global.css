@@ -10,8 +10,8 @@ html {
 
 body {
   margin: 0 auto;
-  min-width: 1100px; 
-  max-width: 1440px; 
+  min-width: 1100px;
+  max-width: 1440px;
   min-height: 100vh;
   font-family: 'Raleway', 'Helvetica Neue', Arial, sans-serif;
   font-weight: 400;
@@ -29,7 +29,7 @@ h1, h2, h3, p, figure, blockquote {
 ul, ol {
   margin: 0;
   padding: 0;
-  list-style: none; 
+  list-style: none;
 }
 
 img {
